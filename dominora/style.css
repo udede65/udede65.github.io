@@ -2,5 +2,7 @@
 body{margin:0;background:#E3F6F0;color:#17414A;font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
 main{max-width:680px;margin:0 auto;padding:28px 16px 80px}
 h1{font-size:30px;line-height:1.25;font-weight:500;margin:34px 0 6px;letter-spacing:.01em}h2{font-size:20px;line-height:1.35;font-weight:600;margin:34px 0 8px}
-p,li{margin:0 0 10px}ul{padding-left:22px}.date{color:#44707A}a{color:#0B5F6E}
+p,li{margin:0 0 10px}ul{padding-inline-start:22px}.date{color:#44707A}a{color:#0B5F6E}
 nav{display:flex;flex-wrap:wrap;gap:2px 16px}nav a,nav b{padding:8px 0;font-size:15px}nav b{font-weight:600}.other a{font-size:17px}
+summary{display:inline-block;padding:8px 0;font-size:15px;font-weight:600;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"";display:inline-block;width:7px;height:7px;margin-inline-start:9px;border:solid;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}[open] summary::after{transform:translateY(1px) rotate(225deg)}
